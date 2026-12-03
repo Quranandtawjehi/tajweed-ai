@@ -163,7 +163,7 @@ def class_penalty(r):
             "Q": np.zeros_like(r), "FV": np.zeros_like(r), "FU": np.zeros_like(r)}
 
 
-def segment_ayah(X, G, anchors, h, r=None, vz=None, w_anchor=0.6, w_prior=4.0, maxdur=1100):
+def segment_ayah(X, G, anchors, h, r=None, vz=None, w_anchor=0.6, w_prior=4.0, maxdur=1600):
     T, K = len(X), len(G)
     vpen = {k: np.r_[0, np.cumsum(v)] for k, v in vowel_penalty(*vz).items()} if vz is not None else {}
     pen = {k: np.r_[0, np.cumsum(v)] for k, v in class_penalty(r).items()} if r is not None else None
@@ -177,8 +177,10 @@ def segment_ayah(X, G, anchors, h, r=None, vz=None, w_anchor=0.6, w_prior=4.0, m
         mu, sd = expected(g, h)
         mu /= STEP
         mn = 6 if g["cls"] == "VV" else 2
+        # longest plausible duration per class (frames): keeps the search fast
+        mx = {"VV": maxdur, "V": 120}.get(g["cls"], 160)
         for t in range(mn, T + 1):
-            s = np.arange(max(0, t - maxdur), t - mn + 1)
+            s = np.arange(max(0, t - mx), t - mn + 1)
             n = (t - s)
             mean = (c1[t] - c1[s]) / n[:, None]
             cost = (c2[t] - c2[s]) - n * (mean ** 2).sum(1)
@@ -220,6 +222,6 @@ def analyze_ayah(y, ai):
     out = []
     for i, g in enumerate(G):
         a, b = (k0 + cuts[i]) * STEP, (k0 + cuts[i + 1]) * STEP
-        out.append(dict(word=g["word"], w=g["w"], phone=g["sym"] * g["n"], cls=g["cls"], tag=g["tag"],
+        out.append(dict(word=g["word"], w=g["w"], phone=g["sym"] * g["n"], n=g["n"], cls=g["cls"], tag=g["tag"],
                         start=round(a, 3), end=round(b, 3), ms=round((b - a) * 1000)))
     return out, h

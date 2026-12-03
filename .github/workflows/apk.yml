@@ -1,0 +1,75 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths: ["web/**", "android/**", "reference/**", "tools/**", ".github/workflows/apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache ONNX model
+        id: model
+        uses: actions/cache@v4
+        with:
+          path: model.onnx
+          key: onnx-${{ hashFiles('tools/export_onnx.py') }}
+
+      - uses: actions/setup-python@v5
+        if: steps.model.outputs.cache-hit != 'true'
+        with: { python-version: "3.11" }
+
+      - name: Export speech model to ONNX
+        if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers onnx onnxruntime onnxscript
+          python tools/export_onnx.py model.onnx
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+
+      - name: Put the web app, model and runtime into the APK assets
+        run: |
+          A=android/app/src/main/assets
+          mkdir -p $A/ort $A/reference
+          cp -r web/* $A/
+          cp reference/*.wav $A/reference/
+          cp model.onnx $A/model.onnx
+          npm i --prefix /tmp/ortw onnxruntime-web@1.31.1
+          D=/tmp/ortw/node_modules/onnxruntime-web/dist
+          cp $D/ort.wasm.min.js $D/ort-wasm-simd-threaded.wasm $D/ort-wasm-simd-threaded.mjs $A/ort/
+          du -sh $A
+
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.9" }
+
+      - name: Build APK
+        run: gradle -p android assembleDebug --no-daemon
+
+      - name: Rename
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk TajweedAI.apk
+
+      - uses: actions/upload-artifact@v4
+        with: { name: TajweedAI-apk, path: TajweedAI.apk }
+
+      - name: Publish release (download link for the phone)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.${{ github.run_number }}
+          name: مُصحّح التجويد v0.1.${{ github.run_number }}
+          body: |
+            نسخة تجريبية لسورة الفاتحة. نزّل TajweedAI.apk وثبّته (اسمح بالتثبيت من مصادر غير معروفة).
+            التحليل كله بيصير جوّا التلفون، بدون إنترنت.
+          files: TajweedAI.apk
+          make_latest: true

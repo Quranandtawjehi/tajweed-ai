@@ -85,7 +85,7 @@ def check(y_student, ai, ref_ayah, y_ref=None):
             ok = rs <= TOL["leen_max"]
             msg = "حرف لين بالوصل: " + ("صح" if ok else "مددته! حرف اللين ما بينمد بالوصل")
             F.append(finding(w, "حرف لين", ok, msg, round(rs, 1), round(rr, 1), ref_ok=rr <= TOL["leen_max"]))
-        if len(s["phone"]) > 1 and s["cls"] != "VV":
+        if s.get("n", 1) > 1 and s["cls"] != "VV":
             ok = rs >= TOL["shadda_ratio"] * rr or rs >= 1.0
             msg = "الحرف المشدد: " + ("واضح" if ok else "ما أعطيته حقه من التشديد")
             F.append(finding(w, "تشديد", ok, msg, round(rs, 1), round(rr, 1)))
