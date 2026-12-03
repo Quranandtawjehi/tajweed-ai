@@ -4,3 +4,4 @@ __pycache__/
 *.m4a
 recordings/
 students/
+!reference/*.wav
