@@ -1,0 +1,12 @@
+{
+  "name": "tajweed-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "مُصحّح التجويد بالذكاء الاصطناعي",
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "onnxruntime-web": "1.31.1"
+  }
+}

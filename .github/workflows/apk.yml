@@ -3,14 +3,14 @@ name: Build APK
 on:
   push:
     branches: [main]
-    paths: ["web/**", "android/**", "reference/**", "tools/**", ".github/workflows/apk.yml"]
+    paths: ["web/**", "reference/**", "tools/**", "assets/**", "package.json", "capacitor.config.json", ".github/workflows/apk.yml"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  apk:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -34,42 +34,57 @@ jobs:
           python tools/export_onnx.py model.onnx
 
       - uses: actions/setup-node@v4
-        with: { node-version: "20" }
-
-      - name: Put the web app, model and runtime into the APK assets
-        run: |
-          A=android/app/src/main/assets
-          mkdir -p $A/ort $A/reference
-          cp -r web/* $A/
-          cp reference/*.wav $A/reference/
-          cp model.onnx $A/model.onnx
-          npm i --prefix /tmp/ortw onnxruntime-web@1.31.1
-          D=/tmp/ortw/node_modules/onnxruntime-web/dist
-          cp $D/ort.wasm.min.js $D/ort-wasm-simd-threaded.wasm $D/ort-wasm-simd-threaded.mjs $A/ort/
-          du -sh $A
+        with: { node-version: 22 }
 
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: "17" }
+        with: { distribution: temurin, java-version: 21 }
 
-      - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: "8.9" }
+      - name: Install Capacitor
+        run: npm install
+
+      - name: Prepare web files
+        run: |
+          mkdir -p www/ort www/reference
+          cp -r web/* www/
+          cp reference/*.wav www/reference/
+          cp model.onnx www/model.onnx
+          D=node_modules/onnxruntime-web/dist
+          cp $D/ort.wasm.min.js $D/ort-wasm-simd-threaded.wasm $D/ort-wasm-simd-threaded.mjs www/ort/
+          du -sh www
+
+      - name: Add Android platform
+        run: npx cap add android
+
+      - name: Microphone permission
+        run: |
+          M=android/app/src/main/AndroidManifest.xml
+          sed -i 's|<uses-permission android:name="android.permission.INTERNET" />|<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />|' $M
+          grep -n "permission" $M
+
+      - name: App icon
+        continue-on-error: true
+        run: npx --yes @capacitor/assets generate --android --iconBackgroundColor "#0b1a2e" --splashBackgroundColor "#0b1a2e"
+
+      - name: Sync
+        run: npx cap sync android
 
       - name: Build APK
-        run: gradle -p android assembleDebug --no-daemon
-
-      - name: Rename
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk TajweedAI.apk
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../TajweedAI.apk
 
       - uses: actions/upload-artifact@v4
         with: { name: TajweedAI-apk, path: TajweedAI.apk }
 
-      - name: Publish release (download link for the phone)
+      - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.${{ github.run_number }}
-          name: مُصحّح التجويد v0.1.${{ github.run_number }}
+          tag_name: v0.2.${{ github.run_number }}
+          name: مُصحّح التجويد v0.2.${{ github.run_number }}
           body: |
-            نسخة تجريبية لسورة الفاتحة. نزّل TajweedAI.apk وثبّته (اسمح بالتثبيت من مصادر غير معروفة).
+            نسخة تجريبية لسورة الفاتحة. نزّل TajweedAI.apk وثبّته.
             التحليل كله بيصير جوّا التلفون، بدون إنترنت.
           files: TajweedAI.apk
           make_latest: true

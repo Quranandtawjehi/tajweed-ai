@@ -1,0 +1,6 @@
+{
+  "appId": "com.nawras.tajweedai",
+  "appName": "مُصحّح التجويد",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b1a2e" }
+}
