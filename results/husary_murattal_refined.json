@@ -1,0 +1,2295 @@
+{
+ "harakah_ms": 155.0,
+ "phones": [
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 4.78,
+   "end": 4.805,
+   "ms": 25
+  },
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 4.805,
+   "end": 4.945,
+   "ms": 140
+  },
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 4.945,
+   "end": 4.965,
+   "ms": 20
+  },
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "uu",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 4.965,
+   "end": 5.18,
+   "ms": 215
+  },
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "ð",
+   "cls": "FV",
+   "tag": "",
+   "start": 5.18,
+   "end": 5.2,
+   "ms": 20
+  },
+  {
+   "ayah": 0,
+   "word": "أَعُوذُ",
+   "phone": "u",
+   "cls": "V",
+   "tag": "",
+   "start": 5.2,
+   "end": 5.31,
+   "ms": 110
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "",
+   "start": 5.31,
+   "end": 5.325,
+   "ms": 15
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 5.325,
+   "end": 5.41,
+   "ms": 85
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 5.41,
+   "end": 5.445,
+   "ms": 35
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 5.445,
+   "end": 5.48,
+   "ms": 35
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 5.48,
+   "end": 5.905,
+   "ms": 425
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "",
+   "start": 5.905,
+   "end": 5.92,
+   "ms": 15
+  },
+  {
+   "ayah": 0,
+   "word": "بِاللَّهِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 5.92,
+   "end": 6.055,
+   "ms": 135
+  },
+  {
+   "ayah": 0,
+   "word": "مِنَ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 6.055,
+   "end": 6.08,
+   "ms": 25
+  },
+  {
+   "ayah": 0,
+   "word": "مِنَ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 6.08,
+   "end": 6.245,
+   "ms": 165
+  },
+  {
+   "ayah": 0,
+   "word": "مِنَ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 6.245,
+   "end": 6.27,
+   "ms": 25
+  },
+  {
+   "ayah": 0,
+   "word": "مِنَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 6.27,
+   "end": 6.395,
+   "ms": 125
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "ʃ",
+   "cls": "FU",
+   "tag": "shamsiyya",
+   "start": 6.395,
+   "end": 6.495,
+   "ms": 100
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "ʃ",
+   "cls": "FU",
+   "tag": "",
+   "start": 6.495,
+   "end": 6.595,
+   "ms": 100
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 6.595,
+   "end": 6.79,
+   "ms": 195
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "leen",
+   "start": 6.79,
+   "end": 6.83,
+   "ms": 40
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "tˤ",
+   "cls": "S",
+   "tag": "tafkheem",
+   "start": 6.83,
+   "end": 6.935,
+   "ms": 105
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2|mufakham",
+   "start": 6.935,
+   "end": 7.995,
+   "ms": 1060
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 7.995,
+   "end": 8.025,
+   "ms": 30
+  },
+  {
+   "ayah": 0,
+   "word": "الشَّيْطَانِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 8.025,
+   "end": 8.605,
+   "ms": 580
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "shamsiyya|tarqeeq_kasr_after",
+   "start": 8.605,
+   "end": 8.635,
+   "ms": 30
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "",
+   "start": 8.635,
+   "end": 8.665,
+   "ms": 30
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 8.665,
+   "end": 9.245,
+   "ms": 580
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "dʒ",
+   "cls": "S",
+   "tag": "qalqalah_letter",
+   "start": 9.245,
+   "end": 9.455,
+   "ms": 210
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 9.455,
+   "end": 9.485,
+   "ms": 30
+  },
+  {
+   "ayah": 0,
+   "word": "الرَّجِيمِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 9.485,
+   "end": 9.505,
+   "ms": 20
+  },
+  {
+   "ayah": 1,
+   "word": "بِسْمِ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "",
+   "start": 10.555,
+   "end": 10.58,
+   "ms": 25
+  },
+  {
+   "ayah": 1,
+   "word": "بِسْمِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 10.58,
+   "end": 10.66,
+   "ms": 80
+  },
+  {
+   "ayah": 1,
+   "word": "بِسْمِ",
+   "phone": "s",
+   "cls": "FU",
+   "tag": "hams|safeer",
+   "start": 10.66,
+   "end": 10.81,
+   "ms": 150
+  },
+  {
+   "ayah": 1,
+   "word": "بِسْمِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 10.81,
+   "end": 10.865,
+   "ms": 55
+  },
+  {
+   "ayah": 1,
+   "word": "بِسْمِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 10.865,
+   "end": 11.01,
+   "ms": 145
+  },
+  {
+   "ayah": 1,
+   "word": "اللَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 11.01,
+   "end": 11.05,
+   "ms": 40
+  },
+  {
+   "ayah": 1,
+   "word": "اللَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 11.05,
+   "end": 11.09,
+   "ms": 40
+  },
+  {
+   "ayah": 1,
+   "word": "اللَّهِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 11.09,
+   "end": 11.74,
+   "ms": 650
+  },
+  {
+   "ayah": 1,
+   "word": "اللَّهِ",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "",
+   "start": 11.74,
+   "end": 11.76,
+   "ms": 20
+  },
+  {
+   "ayah": 1,
+   "word": "اللَّهِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 11.76,
+   "end": 11.89,
+   "ms": 130
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "shamsiyya|tafkheem",
+   "start": 11.89,
+   "end": 11.93,
+   "ms": 40
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 11.93,
+   "end": 11.97,
+   "ms": 40
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 11.97,
+   "end": 12.12,
+   "ms": 150
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "ħ",
+   "cls": "FU",
+   "tag": "hams",
+   "start": 12.12,
+   "end": 12.235,
+   "ms": 115
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 12.235,
+   "end": 12.34,
+   "ms": 105
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 12.34,
+   "end": 12.89,
+   "ms": 550
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 12.89,
+   "end": 13.005,
+   "ms": 115
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 13.005,
+   "end": 13.09,
+   "ms": 85
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "shamsiyya|tafkheem",
+   "start": 13.09,
+   "end": 13.12,
+   "ms": 30
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 13.12,
+   "end": 13.15,
+   "ms": 30
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 13.15,
+   "end": 13.24,
+   "ms": 90
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "ħ",
+   "cls": "FU",
+   "tag": "",
+   "start": 13.24,
+   "end": 13.365,
+   "ms": 125
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 13.365,
+   "end": 14.56,
+   "ms": 1195
+  },
+  {
+   "ayah": 1,
+   "word": "الرَّحِيمِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 14.56,
+   "end": 14.995,
+   "ms": 435
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 14.57,
+   "end": 14.59,
+   "ms": 20
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 14.59,
+   "end": 14.71,
+   "ms": 120
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "qamariyya:izhar",
+   "start": 14.71,
+   "end": 14.745,
+   "ms": 35
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "ħ",
+   "cls": "FU",
+   "tag": "hams",
+   "start": 14.745,
+   "end": 14.765,
+   "ms": 20
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 14.765,
+   "end": 14.9,
+   "ms": 135
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "izhar_shafawi",
+   "start": 14.9,
+   "end": 14.96,
+   "ms": 60
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "d",
+   "cls": "S",
+   "tag": "",
+   "start": 14.96,
+   "end": 15.395,
+   "ms": 435
+  },
+  {
+   "ayah": 2,
+   "word": "الْحَمْدُ",
+   "phone": "u",
+   "cls": "V",
+   "tag": "",
+   "start": 15.395,
+   "end": 15.425,
+   "ms": 30
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 15.425,
+   "end": 15.44,
+   "ms": 15
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 15.44,
+   "end": 15.47,
+   "ms": 30
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 15.47,
+   "end": 15.485,
+   "ms": 15
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "lam_jalala:tarqeeq",
+   "start": 15.485,
+   "end": 15.5,
+   "ms": 15
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 15.5,
+   "end": 15.535,
+   "ms": 35
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "",
+   "start": 15.535,
+   "end": 15.575,
+   "ms": 40
+  },
+  {
+   "ayah": 2,
+   "word": "لِلَّهِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 15.575,
+   "end": 15.605,
+   "ms": 30
+  },
+  {
+   "ayah": 2,
+   "word": "رَبِّ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 15.605,
+   "end": 15.62,
+   "ms": 15
+  },
+  {
+   "ayah": 2,
+   "word": "رَبِّ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 15.62,
+   "end": 15.65,
+   "ms": 30
+  },
+  {
+   "ayah": 2,
+   "word": "رَبِّ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "shadda",
+   "start": 15.65,
+   "end": 16.085,
+   "ms": 435
+  },
+  {
+   "ayah": 2,
+   "word": "رَبِّ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "",
+   "start": 16.085,
+   "end": 16.52,
+   "ms": 435
+  },
+  {
+   "ayah": 2,
+   "word": "رَبِّ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 16.52,
+   "end": 17.1,
+   "ms": 580
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "qamariyya:izhar",
+   "start": 17.1,
+   "end": 17.27,
+   "ms": 170
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 17.27,
+   "end": 17.32,
+   "ms": 50
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 17.32,
+   "end": 18.38,
+   "ms": 1060
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 18.38,
+   "end": 18.48,
+   "ms": 100
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 18.48,
+   "end": 19.06,
+   "ms": 580
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 19.06,
+   "end": 19.085,
+   "ms": 25
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 19.085,
+   "end": 21.105,
+   "ms": 2020
+  },
+  {
+   "ayah": 2,
+   "word": "الْعَالَمِينَ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 21.105,
+   "end": 21.505,
+   "ms": 400
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 22.215,
+   "end": 22.24,
+   "ms": 25
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 22.24,
+   "end": 22.4,
+   "ms": 160
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "shamsiyya|tafkheem",
+   "start": 22.4,
+   "end": 22.43,
+   "ms": 30
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 22.43,
+   "end": 22.46,
+   "ms": 30
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 22.46,
+   "end": 22.79,
+   "ms": 330
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "ħ",
+   "cls": "FU",
+   "tag": "hams",
+   "start": 22.79,
+   "end": 22.815,
+   "ms": 25
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 22.815,
+   "end": 22.965,
+   "ms": 150
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 22.965,
+   "end": 23.605,
+   "ms": 640
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 23.605,
+   "end": 23.65,
+   "ms": 45
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحْمَٰنِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 23.65,
+   "end": 23.735,
+   "ms": 85
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "shamsiyya|tafkheem",
+   "start": 23.735,
+   "end": 23.77,
+   "ms": 35
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 23.77,
+   "end": 23.805,
+   "ms": 35
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 23.805,
+   "end": 23.98,
+   "ms": 175
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "ħ",
+   "cls": "FU",
+   "tag": "",
+   "start": 23.98,
+   "end": 24.095,
+   "ms": 115
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 24.095,
+   "end": 25.615,
+   "ms": 1520
+  },
+  {
+   "ayah": 3,
+   "word": "الرَّحِيمِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 25.615,
+   "end": 25.86,
+   "ms": 245
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 26.73,
+   "end": 26.82,
+   "ms": 90
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 26.82,
+   "end": 27.2,
+   "ms": 380
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 27.2,
+   "end": 27.24,
+   "ms": 40
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 27.24,
+   "end": 27.39,
+   "ms": 150
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "k",
+   "cls": "S",
+   "tag": "hams",
+   "start": 27.39,
+   "end": 27.47,
+   "ms": 80
+  },
+  {
+   "ayah": 4,
+   "word": "مَالِكِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 27.47,
+   "end": 27.65,
+   "ms": 180
+  },
+  {
+   "ayah": 4,
+   "word": "يَوْمِ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "",
+   "start": 27.65,
+   "end": 27.69,
+   "ms": 40
+  },
+  {
+   "ayah": 4,
+   "word": "يَوْمِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 27.69,
+   "end": 28.27,
+   "ms": 580
+  },
+  {
+   "ayah": 4,
+   "word": "يَوْمِ",
+   "phone": "w",
+   "cls": "L",
+   "tag": "leen:no_madd",
+   "start": 28.27,
+   "end": 28.31,
+   "ms": 40
+  },
+  {
+   "ayah": 4,
+   "word": "يَوْمِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 28.31,
+   "end": 28.41,
+   "ms": 100
+  },
+  {
+   "ayah": 4,
+   "word": "يَوْمِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 28.41,
+   "end": 28.49,
+   "ms": 80
+  },
+  {
+   "ayah": 4,
+   "word": "الدِّينِ",
+   "phone": "d",
+   "cls": "S",
+   "tag": "shamsiyya",
+   "start": 28.49,
+   "end": 28.545,
+   "ms": 55
+  },
+  {
+   "ayah": 4,
+   "word": "الدِّينِ",
+   "phone": "d",
+   "cls": "S",
+   "tag": "",
+   "start": 28.545,
+   "end": 28.595,
+   "ms": 50
+  },
+  {
+   "ayah": 4,
+   "word": "الدِّينِ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 28.595,
+   "end": 30.125,
+   "ms": 1530
+  },
+  {
+   "ayah": 4,
+   "word": "الدِّينِ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 30.125,
+   "end": 30.33,
+   "ms": 205
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 31.525,
+   "end": 31.55,
+   "ms": 25
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 31.55,
+   "end": 31.74,
+   "ms": 190
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "shadda",
+   "start": 31.74,
+   "end": 31.78,
+   "ms": 40
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "",
+   "start": 31.78,
+   "end": 31.82,
+   "ms": 40
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 31.82,
+   "end": 32.35,
+   "ms": 530
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "k",
+   "cls": "S",
+   "tag": "hams",
+   "start": 32.35,
+   "end": 32.375,
+   "ms": 25
+  },
+  {
+   "ayah": 5,
+   "word": "إِيَّاكَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 32.375,
+   "end": 32.91,
+   "ms": 535
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 32.91,
+   "end": 33.025,
+   "ms": 115
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 33.025,
+   "end": 33.18,
+   "ms": 155
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "sakin",
+   "start": 33.18,
+   "end": 33.21,
+   "ms": 30
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "qalqalah_sughra",
+   "start": 33.21,
+   "end": 33.23,
+   "ms": 20
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "u",
+   "cls": "V",
+   "tag": "",
+   "start": 33.23,
+   "end": 33.635,
+   "ms": 405
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "d",
+   "cls": "S",
+   "tag": "",
+   "start": 33.635,
+   "end": 33.66,
+   "ms": 25
+  },
+  {
+   "ayah": 5,
+   "word": "نَعْبُدُ",
+   "phone": "u",
+   "cls": "V",
+   "tag": "",
+   "start": 33.66,
+   "end": 33.79,
+   "ms": 130
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "w",
+   "cls": "L",
+   "tag": "",
+   "start": 33.79,
+   "end": 33.83,
+   "ms": 40
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 33.83,
+   "end": 33.935,
+   "ms": 105
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 33.935,
+   "end": 33.955,
+   "ms": 20
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 33.955,
+   "end": 34.04,
+   "ms": 85
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "shadda",
+   "start": 34.04,
+   "end": 34.075,
+   "ms": 35
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "",
+   "start": 34.075,
+   "end": 34.11,
+   "ms": 35
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 34.11,
+   "end": 34.55,
+   "ms": 440
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "k",
+   "cls": "S",
+   "tag": "hams",
+   "start": 34.55,
+   "end": 34.575,
+   "ms": 25
+  },
+  {
+   "ayah": 5,
+   "word": "وَإِيَّاكَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 34.575,
+   "end": 34.745,
+   "ms": 170
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 34.745,
+   "end": 34.775,
+   "ms": 30
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 34.775,
+   "end": 34.93,
+   "ms": 155
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "s",
+   "cls": "FU",
+   "tag": "hams|safeer",
+   "start": 34.93,
+   "end": 35.075,
+   "ms": 145
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "t",
+   "cls": "S",
+   "tag": "hams",
+   "start": 35.075,
+   "end": 35.18,
+   "ms": 105
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 35.18,
+   "end": 35.425,
+   "ms": 245
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 35.425,
+   "end": 35.45,
+   "ms": 25
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 35.45,
+   "end": 37.115,
+   "ms": 1665
+  },
+  {
+   "ayah": 5,
+   "word": "نَسْتَعِينُ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 37.115,
+   "end": 37.315,
+   "ms": 200
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 38.33,
+   "end": 38.35,
+   "ms": 20
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 38.35,
+   "end": 38.495,
+   "ms": 145
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "hams:sakin",
+   "start": 38.495,
+   "end": 38.51,
+   "ms": 15
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "d",
+   "cls": "S",
+   "tag": "",
+   "start": 38.51,
+   "end": 38.525,
+   "ms": 15
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 38.525,
+   "end": 38.6,
+   "ms": 75
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 38.6,
+   "end": 38.675,
+   "ms": 75
+  },
+  {
+   "ayah": 6,
+   "word": "اهْدِنَا",
+   "phone": "a",
+   "cls": "V",
+   "tag": "alif_dropped_wasl",
+   "start": 38.675,
+   "end": 39.02,
+   "ms": 345
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "sˤ",
+   "cls": "FU",
+   "tag": "shamsiyya|itbaq|tafkheem|safeer",
+   "start": 39.02,
+   "end": 39.12,
+   "ms": 100
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "sˤ",
+   "cls": "FU",
+   "tag": "",
+   "start": 39.12,
+   "end": 39.215,
+   "ms": 95
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 39.215,
+   "end": 39.41,
+   "ms": 195
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 39.41,
+   "end": 39.44,
+   "ms": 30
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2|mufakham",
+   "start": 39.44,
+   "end": 39.645,
+   "ms": 205
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "tˤ",
+   "cls": "S",
+   "tag": "itbaq",
+   "start": 39.645,
+   "end": 39.66,
+   "ms": 15
+  },
+  {
+   "ayah": 6,
+   "word": "الصِّرَاطَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 39.66,
+   "end": 39.77,
+   "ms": 110
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "qamariyya:izhar",
+   "start": 39.77,
+   "end": 39.8,
+   "ms": 30
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 39.8,
+   "end": 39.865,
+   "ms": 65
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "u",
+   "cls": "V",
+   "tag": "",
+   "start": 39.865,
+   "end": 40.42,
+   "ms": 555
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "s",
+   "cls": "FU",
+   "tag": "hams|safeer",
+   "start": 40.42,
+   "end": 40.555,
+   "ms": 135
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "t",
+   "cls": "S",
+   "tag": "",
+   "start": 40.555,
+   "end": 40.65,
+   "ms": 95
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 40.65,
+   "end": 40.88,
+   "ms": 230
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "q",
+   "cls": "S",
+   "tag": "istila:kasr",
+   "start": 40.88,
+   "end": 40.95,
+   "ms": 70
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 40.95,
+   "end": 42.54,
+   "ms": 1590
+  },
+  {
+   "ayah": 6,
+   "word": "الْمُسْتَقِيمَ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 42.54,
+   "end": 42.74,
+   "ms": 200
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "sˤ",
+   "cls": "FU",
+   "tag": "tafkheem:kasr",
+   "start": 43.83,
+   "end": 43.93,
+   "ms": 100
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 43.93,
+   "end": 44.025,
+   "ms": 95
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tafkheem",
+   "start": 44.025,
+   "end": 44.05,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "tabii:2|mufakham",
+   "start": 44.05,
+   "end": 44.475,
+   "ms": 425
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "tˤ",
+   "cls": "S",
+   "tag": "itbaq",
+   "start": 44.475,
+   "end": 44.505,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "صِرَاطَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 44.505,
+   "end": 44.81,
+   "ms": 305
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "shadda",
+   "start": 44.81,
+   "end": 44.84,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 44.84,
+   "end": 44.87,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 44.87,
+   "end": 45.045,
+   "ms": 175
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "ð",
+   "cls": "FV",
+   "tag": "rakhawa",
+   "start": 45.045,
+   "end": 45.07,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 45.07,
+   "end": 45.405,
+   "ms": 335
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "",
+   "start": 45.405,
+   "end": 45.43,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "الَّذِينَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 45.43,
+   "end": 45.58,
+   "ms": 150
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "ʔ",
+   "cls": "S",
+   "tag": "",
+   "start": 45.58,
+   "end": 45.625,
+   "ms": 45
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 45.625,
+   "end": 45.745,
+   "ms": 120
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "izhar_halqi",
+   "start": 45.745,
+   "end": 45.78,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 45.78,
+   "end": 45.805,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 45.805,
+   "end": 46.29,
+   "ms": 485
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "izhar_shafawi",
+   "start": 46.29,
+   "end": 46.325,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "t",
+   "cls": "S",
+   "tag": "",
+   "start": 46.325,
+   "end": 46.41,
+   "ms": 85
+  },
+  {
+   "ayah": 7,
+   "word": "أَنْعَمْتَ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 46.41,
+   "end": 46.84,
+   "ms": 430
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 46.84,
+   "end": 46.87,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 46.87,
+   "end": 47.03,
+   "ms": 160
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 47.03,
+   "end": 47.065,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 47.065,
+   "end": 47.215,
+   "ms": 150
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "leen",
+   "start": 47.215,
+   "end": 47.255,
+   "ms": 40
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "",
+   "start": 47.255,
+   "end": 47.275,
+   "ms": 20
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 47.275,
+   "end": 47.565,
+   "ms": 290
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "izhar_shafawi",
+   "start": 47.565,
+   "end": 47.6,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "غَيْرِ",
+   "phone": "ɣ",
+   "cls": "FV",
+   "tag": "istila",
+   "start": 47.6,
+   "end": 47.62,
+   "ms": 20
+  },
+  {
+   "ayah": 7,
+   "word": "غَيْرِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 47.62,
+   "end": 48.19,
+   "ms": 570
+  },
+  {
+   "ayah": 7,
+   "word": "غَيْرِ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "leen",
+   "start": 48.19,
+   "end": 48.225,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "غَيْرِ",
+   "phone": "r",
+   "cls": "L",
+   "tag": "tarqeeq",
+   "start": 48.225,
+   "end": 48.26,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "غَيْرِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 48.26,
+   "end": 48.8,
+   "ms": 540
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "qamariyya:izhar",
+   "start": 48.8,
+   "end": 48.835,
+   "ms": 35
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "",
+   "start": 48.835,
+   "end": 49.09,
+   "ms": 255
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 49.09,
+   "end": 49.525,
+   "ms": 435
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "ɣ",
+   "cls": "FV",
+   "tag": "istila:sakin",
+   "start": 49.525,
+   "end": 49.55,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "dˤ",
+   "cls": "S",
+   "tag": "istitalah|itbaq|jahr",
+   "start": 49.55,
+   "end": 49.565,
+   "ms": 15
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "uu",
+   "cls": "VV",
+   "tag": "tabii:2",
+   "start": 49.565,
+   "end": 50.39,
+   "ms": 825
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "b",
+   "cls": "S",
+   "tag": "",
+   "start": 50.39,
+   "end": 50.415,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "الْمَغْضُوبِ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 50.415,
+   "end": 50.61,
+   "ms": 195
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "ʕ",
+   "cls": "Q",
+   "tag": "",
+   "start": 50.61,
+   "end": 50.635,
+   "ms": 25
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 50.635,
+   "end": 50.815,
+   "ms": 180
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 50.815,
+   "end": 50.855,
+   "ms": 40
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 50.855,
+   "end": 51.025,
+   "ms": 170
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "y",
+   "cls": "L",
+   "tag": "leen",
+   "start": 51.025,
+   "end": 51.055,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "h",
+   "cls": "FU",
+   "tag": "",
+   "start": 51.055,
+   "end": 51.07,
+   "ms": 15
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "i",
+   "cls": "V",
+   "tag": "",
+   "start": 51.07,
+   "end": 51.225,
+   "ms": 155
+  },
+  {
+   "ayah": 7,
+   "word": "عَلَيْهِمْ",
+   "phone": "m",
+   "cls": "N",
+   "tag": "izhar_shafawi",
+   "start": 51.225,
+   "end": 51.66,
+   "ms": 435
+  },
+  {
+   "ayah": 7,
+   "word": "وَلَا",
+   "phone": "w",
+   "cls": "L",
+   "tag": "",
+   "start": 51.66,
+   "end": 51.7,
+   "ms": 40
+  },
+  {
+   "ayah": 7,
+   "word": "وَلَا",
+   "phone": "a",
+   "cls": "V",
+   "tag": "",
+   "start": 51.7,
+   "end": 51.945,
+   "ms": 245
+  },
+  {
+   "ayah": 7,
+   "word": "وَلَا",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 51.945,
+   "end": 51.975,
+   "ms": 30
+  },
+  {
+   "ayah": 7,
+   "word": "وَلَا",
+   "phone": "a",
+   "cls": "V",
+   "tag": "alif_dropped_wasl",
+   "start": 51.975,
+   "end": 52.17,
+   "ms": 195
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "dˤ",
+   "cls": "S",
+   "tag": "shamsiyya|istitalah|itbaq",
+   "start": 52.17,
+   "end": 52.185,
+   "ms": 15
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "dˤ",
+   "cls": "S",
+   "tag": "",
+   "start": 52.185,
+   "end": 52.2,
+   "ms": 15
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "aa",
+   "cls": "VV",
+   "tag": "lazim_kalimi_muthaqqal:6",
+   "start": 52.2,
+   "end": 55.18,
+   "ms": 2980
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "shadda|tarqeeq",
+   "start": 55.18,
+   "end": 55.22,
+   "ms": 40
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "l",
+   "cls": "L",
+   "tag": "",
+   "start": 55.22,
+   "end": 55.26,
+   "ms": 40
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "ii",
+   "cls": "VV",
+   "tag": "arid:2/4/6",
+   "start": 55.26,
+   "end": 57.28,
+   "ms": 2020
+  },
+  {
+   "ayah": 7,
+   "word": "الضَّالِّينَ",
+   "phone": "n",
+   "cls": "N",
+   "tag": "waqf",
+   "start": 57.28,
+   "end": 57.715,
+   "ms": 435
+  }
+ ]
+}
