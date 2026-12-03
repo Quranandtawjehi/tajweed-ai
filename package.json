@@ -8,5 +8,8 @@
     "@capacitor/cli": "^7.0.0",
     "@capacitor/core": "^7.0.0",
     "onnxruntime-web": "1.31.1"
+  },
+  "dependencies": {
+    "@capacitor/filesystem": "^7.0.0"
   }
 }

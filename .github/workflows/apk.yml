@@ -33,6 +33,15 @@ jobs:
           pip install transformers onnx onnxruntime onnxscript
           python tools/export_onnx.py model.onnx
 
+      - name: Publish the model once (the app downloads it on first run)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: model-v1
+          name: Speech model (ONNX) v1
+          body: "النموذج الصوتي للتطبيق. التطبيق بينزّله تلقائياً أول مرة."
+          files: model.onnx
+          make_latest: false
+
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
 
@@ -47,7 +56,6 @@ jobs:
           mkdir -p www/ort www/reference
           cp -r web/* www/
           cp reference/*.wav www/reference/
-          cp model.onnx www/model.onnx
           D=node_modules/onnxruntime-web/dist
           cp $D/ort.wasm.min.js $D/ort-wasm-simd-threaded.wasm $D/ort-wasm-simd-threaded.mjs www/ort/
           du -sh www
