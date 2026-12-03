@@ -1,0 +1,6 @@
+praat-parselmouth
+numpy
+torch
+transformers
+librosa
+soundfile
